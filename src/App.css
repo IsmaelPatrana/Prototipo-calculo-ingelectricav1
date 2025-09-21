@@ -38,3 +38,300 @@ button { padding: 10px 15px; border: none; border-radius: 4px; color: white; cur
 .verification-badge { margin-top: 20px; padding: 10px; border-radius: 4px; text-align: center; font-weight: bold; color: white; }
 .verification-badge.success { background-color: #28a745; }
 .verification-badge.failure { background-color: #dc3545; }
+
+
+.menu-card .card-content {
+  padding: 20px;
+  text-align: center; /* 1. Centra todo el texto dentro de la tarjeta */
+}
+
+.menu-card h3 {
+  margin-top: 0;
+  margin-bottom: 15px;  /* Espacio debajo de la línea */
+  padding-bottom: 15px; /* Espacio entre el texto y la línea */
+  color: #005a87;
+  border-bottom: 1px solid #e0e0e0; /* 2. Añade la barra divisoria */
+}
+
+.menu-card p {
+  font-size: 16px;
+  color: #555; /* Un color un poco más suave para la descripción */
+  line-height: 1.5; /* Mejora la legibilidad del párrafo */
+  margin-bottom: 0;
+}
+
+
+
+.menu-container {
+  max-width: 900px;
+  text-align: center;
+  padding: 40px;
+}
+
+.menu-container h1 {
+  font-size: 36px;
+}
+
+.menu-container p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.menu-cards {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.menu-card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  width: 350px;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.menu-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+}
+
+.menu-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover; /* Asegura que la imagen cubra el espacio sin deformarse */
+}
+
+
+.btn-back {
+  background: none;
+  border: none;
+  color: #007bff;
+  position: absolute;
+  top: 25px;
+  left: 25px;
+  padding: 10px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.btn-back:hover {
+  text-decoration: underline;
+}
+
+/* Estilos para multifamiliar */
+
+
+.apartment-type-card {
+  background-color: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+}
+
+.apartment-type-card .card-header {
+  background-color: #f9f9f9;
+  padding: 10px 20px;
+  border-bottom: 1px solid #e0e0e0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.apartment-type-card h3 {
+  margin: 0;
+  color: #333;
+}
+
+.apartment-type-card .card-body {
+  padding: 20px;
+}
+
+.btn-delete-type {
+  background: none;
+  border: none;
+  color: #dc3545;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 0 10px;
+}
+.btn-delete-type:hover {
+  color: #a01c28;
+}
+
+.btn-add-type {
+  width: 100%;
+  padding: 15px;
+  background-color: #e7f5ff;
+  color: #007bff;
+  border: 1px dashed #007bff;
+  font-weight: bold;
+  font-size: 16px;
+}
+.btn-add-type:hover {
+  background-color: #d0eaff;
+}
+
+/* src/App.css (añadir al final) */
+
+.apartment-type-card .sub-header {
+  font-size: 16px;
+  color: #555;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.btn-preset-small {
+  background-color: #f0f0f0;
+  color: #333;
+  border: 1px solid #ccc;
+  font-weight: normal;
+  padding: 5px 10px;
+  font-size: 14px;
+}
+.btn-preset-small:hover {
+  background-color: #e0e0e0;
+}
+
+.description-text {
+  font-size: 15px;
+  color: #666;
+  margin-top: -15px;
+  margin-bottom: 20px;
+}
+
+/* src/App.css (añadir al final) */
+
+.apartment-type-title {
+  font-size: 18px;
+  font-weight: bold;
+  border: none;
+  background-color: transparent;
+  width: 100%;
+}
+
+.apartment-type-title:focus {
+  outline: none;
+  background-color: #fff;
+}
+
+/* src/App.css (añadir al final) */
+
+.report-main-title {
+    width: 100%;
+    text-align: center;
+    font-size: 28px;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #005a87;
+}
+
+.apartment-reports-section {
+    margin-top: 30px;
+}
+
+.apartment-type-report {
+    border: 1px solid #b3d4e6;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    padding: 0 20px 20px 20px;
+}
+
+.apartment-type-report h3 {
+    text-align: center;
+    background-color: #e7f5ff;
+    color: #005a87;
+    padding: 15px;
+    margin: 0 -20px 20px -20px;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+    border-bottom: 1px solid #b3d4e6;
+}
+
+/* Ajuste para que los reportes anidados no tengan un borde superior */
+.apartment-type-report .results-section {
+    margin-top: 0;
+    padding-top: 0;
+    border-top: none;
+}
+
+/* src/App.css (añadir al final) */
+
+.report-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.report-header h2 {
+  margin: 0;
+  border-bottom: none;
+}
+
+.btn-download {
+  background-color: #17a2b8;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.btn-download:hover {
+  background-color: #138496;
+}
+
+/* src/App.css (añadir al final) */
+
+.divider {
+  border: none;
+  border-top: 1px solid #ddd;
+  margin: 10px 0;
+}
+
+.report-grid-condensed {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 15px;
+}
+
+.report-grid-condensed h4 {
+  margin-top: 0;
+  margin-bottom: 15px;
+  color: #333;
+  font-size: 16px;
+  border-bottom: 1px solid #ddd;
+  padding-bottom: 8px;
+}
+
+.report-grid-condensed .summary-item p {
+  font-size: 16px;
+}
+
+.report-grid-condensed .summary-item span {
+  font-size: 14px;
+}
+
+.report-grid-condensed li {
+  font-size: 14px;
+}
+
+/* src/App.css (añadir al final) */
+.error-message {
+  color: #721c24;
+  background-color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  border-radius: 4px;
+  padding: 15px;
+  text-align: center;
+}
